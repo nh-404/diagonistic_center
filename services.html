@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services · DiagnoCare</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>body{font-family:'Inter',system-ui,sans-serif;}</style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex items-center justify-between py-4">
+      <a href="index.html" class="flex items-center gap-2 text-2xl font-bold tracking-tight text-sky-700">
+        <span class="text-3xl">🔬</span><span>Diagno<span class="text-slate-800">Care</span></span>
+      </a>
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+        <a href="index.html" class="hover:text-sky-700 transition">Home</a>
+        <a href="services.html" class="text-sky-700 font-semibold">Services</a>
+        <a href="doctors.html" class="hover:text-sky-700 transition">Doctors</a>
+        <a href="about.html" class="hover:text-sky-700 transition">About</a>
+        <a href="contact.html" class="hover:text-sky-700 transition">Contact</a>
+      </nav>
+      <a href="contact.html" class="hidden sm:inline-block bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-md shadow-sky-200 transition">Book Appointment</a>
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 py-4 px-5 space-y-3 text-base font-medium text-slate-700">
+      <a href="index.html" class="block hover:text-sky-700">Home</a>
+      <a href="services.html" class="block text-sky-700 font-semibold">Services</a>
+      <a href="doctors.html" class="block hover:text-sky-700">Doctors</a>
+      <a href="about.html" class="block hover:text-sky-700">About</a>
+      <a href="contact.html" class="block hover:text-sky-700">Contact</a>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="py-16 bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+      <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">Our Services</span>
+      <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 mt-2">Diagnostics built around you</h1>
+      <p class="text-slate-600 mt-4 text-lg max-w-3xl mx-auto">Full spectrum of diagnostic services with rapid turnaround.</p>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID -->
+  <section class="py-20 bg-slate-50">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">🩸</div>
+          <h3 class="text-2xl font-bold text-slate-800">Pathology</h3>
+          <p class="text-slate-500 mt-3 text-sm">CBC, lipid profile, liver & kidney function, thyroid, diabetes screening.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ Same‑day reports</li><li>✓ Home collection</li><li>✓ NABL certified</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $25</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">📸</div>
+          <h3 class="text-2xl font-bold text-slate-800">Radiology & Imaging</h3>
+          <p class="text-slate-500 mt-3 text-sm">Digital X‑ray, ultrasound, CT scan, and MRI with detailed reports.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ Low‑dose CT</li><li>✓ 3T MRI</li><li>✓ Expert radiologists</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $60</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">❤️</div>
+          <h3 class="text-2xl font-bold text-slate-800">Cardiology</h3>
+          <p class="text-slate-500 mt-3 text-sm">ECG, echocardiography, stress tests, and Holter monitoring.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ Quick results</li><li>✓ Cardiologist reviewed</li><li>✓ Preventive packages</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $45</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">🧬</div>
+          <h3 class="text-2xl font-bold text-slate-800">Genomic Testing</h3>
+          <p class="text-slate-500 mt-3 text-sm">Genetic screening, carrier testing, and personalized health insights.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ Hereditary risk panels</li><li>✓ Pharmacogenomics</li><li>✓ Genetic counselling</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $199</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">🧪</div>
+          <h3 class="text-2xl font-bold text-slate-800">Specialized Tests</h3>
+          <p class="text-slate-500 mt-3 text-sm">Hormone assays, tumor markers, allergy panels, autoimmune screens.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ High sensitivity</li><li>✓ Rapid turnaround</li><li>✓ Pathologist verified</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $35</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition">
+          <div class="text-4xl mb-4">🚑</div>
+          <h3 class="text-2xl font-bold text-slate-800">Home Collection</h3>
+          <p class="text-slate-500 mt-3 text-sm">Safe sample collection at your home or office.</p>
+          <ul class="mt-5 space-y-2 text-sm text-slate-600">
+            <li>✓ Trained phlebotomists</li><li>✓ Morning slots</li><li>✓ Digital reports</li>
+          </ul>
+          <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+            <span class="text-sky-700 font-bold text-lg">From $19</span>
+            <a href="contact.html" class="text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="mt-16 bg-sky-700 rounded-3xl p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <h3 class="text-2xl font-bold text-white">Not sure which test you need?</h3>
+          <p class="text-sky-100 mt-2">Our advisors can help you choose the right package.</p>
+        </div>
+        <a href="contact.html" class="bg-white text-sky-700 font-semibold px-8 py-3.5 rounded-full shadow-lg hover:bg-sky-50 transition">Talk to an advisor</a>
+      </div>
+    </div>
+  </section>
+
+<footer class="bg-slate-900 text-slate-300 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-2 text-2xl font-bold text-white">
+        <span>🔬</span> DiagnoCare
+      </div>
+      <p class="mt-4 text-sm text-slate-400">Accurate diagnostics, compassionate care.</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-white">Home</a></li>
+        <li><a href="services.html" class="hover:text-white">Services</a></li>
+        <li><a href="doctors.html" class="hover:text-white">Doctors</a></li>
+        <li><a href="about.html" class="hover:text-white">About</a></li>
+        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Services</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="services.html" class="hover:text-white">Pathology</a></li>
+        <li><a href="services.html" class="hover:text-white">Radiology</a></li>
+        <li><a href="services.html" class="hover:text-white">Cardiology</a></li>
+        <li><a href="services.html" class="hover:text-white">Genomic Tests</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Contact</h4>
+      <ul class="space-y-3 text-sm">
+        <li>📍 42 Health Ave, MedCity</li>
+        <li>📞 +1 (800) 555-0199</li>
+        <li>✉️ <a href="mailto:care@diagnocare.com" class="hover:text-white">care@diagnocare.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 mt-12 pt-8 border-t border-slate-800 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+    <p>© 2026 DiagnoCare Diagnostic Hospital. All rights reserved.</p>
+    <p>
+      Developed By
+      <a href="https://www.linkedin.com/in/abhinav-singh-0b3a1b1b6/" class="text-sky-500 hover:underline" target="_blank" rel="noopener">Abhinav Singh</a>
+    </p>
+  </div>
+</footer>
+  <script>
+    const btn=document.getElementById('mobile-menu-btn');
+    const menu=document.getElementById('mobile-menu');
+    btn.addEventListener('click',()=>menu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>

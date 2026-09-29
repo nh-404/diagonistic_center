@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SHANDHANI DIAGNOSTIC COMPLEX</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .bg-grid {
+      background-image: radial-gradient(circle at 1px 1px, #e2e8f0 1px, transparent 1px);
+      background-size: 40px 40px;
+    }
+    .page { display: none; }
+    .page.active { display: block; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-wrap items-center justify-between py-4">
+      <a href="#" data-page="home" class="nav-link flex items-center gap-3 text-xl sm:text-2xl font-bold tracking-tight text-sky-700">
+        <!-- LOGO IMAGE -->
+        <img
+          src="asset/images/logo.jpg"
+          alt="SHANDHANI Diagnostic Complex Logo"
+          class="h-10 sm:h-12 w-auto object-contain"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';"
+        >
+        <!-- FALLBACK EMOJI -->
+        <span class="text-3xl hidden">🔬</span>
+        <span>SHANDHANI<span class="text-slate-800"> DIAGNOSTIC</span></span>
+      </a>
+
+      <!-- Desktop nav -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+        <a href="#" data-page="home" class="nav-link hover:text-sky-700 transition">Home</a>
+        <a href="#" data-page="services" class="nav-link hover:text-sky-700 transition">Services</a>
+        <a href="#" data-page="doctors" class="nav-link hover:text-sky-700 transition">Doctors</a>
+        <a href="#" data-page="about" class="nav-link hover:text-sky-700 transition">About</a>
+        <a href="#" data-page="contact" class="nav-link hover:text-sky-700 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="#" data-page="contact" class="nav-link hidden sm:inline-block bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-md shadow-sky-200 transition">
+          Book Appointment
+        </a>
+        <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-slate-600 hover:bg-slate-100 focus:outline-none">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-200 py-4 px-5 space-y-3 text-base font-medium text-slate-700">
+      <a href="#" data-page="home" class="nav-link block hover:text-sky-700">Home</a>
+      <a href="#" data-page="services" class="nav-link block hover:text-sky-700">Services</a>
+      <a href="#" data-page="doctors" class="nav-link block hover:text-sky-700">Doctors</a>
+      <a href="#" data-page="about" class="nav-link block hover:text-sky-700">About</a>
+      <a href="#" data-page="contact" class="nav-link block hover:text-sky-700">Contact</a>
+      <a href="#" data-page="contact" class="nav-link block bg-sky-600 text-white text-center px-4 py-2.5 rounded-full mt-2">Book Appointment</a>
+    </div>
+  </header>
+
+  <!-- ================================================================ -->
+  <!-- PAGE: HOME -->
+  <!-- ================================================================ -->
+  <div id="page-home" class="page active">
+    <section class="relative overflow-hidden min-h-[600px] flex items-center">
+
+      <!-- Background Image -->
+      <div class="absolute inset-0 z-0">
+        <img src="asset/images/cover.jpg" alt="Diagnostic laboratory" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-slate-900/70 to-slate-900/40"></div>
+        <div class="absolute inset-0 bg-grid opacity-10 pointer-events-none"></div>
+      </div>
+
+      <!-- Hero Content -->
+      <div class="relative z-10 max-w-7xl mx-auto px-5 sm:px-8 py-24 w-full">
+        <div class="max-w-3xl text-center lg:text-left mx-auto lg:mx-0">
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
+            <span class="w-2 h-2 bg-sky-400 rounded-full animate-pulse"></span>
+            NABL accredited · 24/7 diagnostics
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+            Accurate diagnosis,<br />
+            <span class="text-sky-400">compassionate care.</span>
+          </h1>
+          <p class="mt-6 text-lg text-slate-200 max-w-2xl mx-auto lg:mx-0">
+            Advanced pathology, imaging &amp; preventive health checks — all under one roof.
+            Get reports within 24 hours with our state-of-the-art laboratory.
+          </p>
+          <div class="mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-4">
+            <a href="#" data-page="contact" class="nav-link bg-sky-600 hover:bg-sky-700 text-white font-semibold px-8 py-3.5 rounded-full shadow-lg shadow-sky-900/40 transition">
+              Book a test
+            </a>
+            <a href="#" data-page="services" class="nav-link bg-white/10 backdrop-blur-sm border border-white/30 hover:bg-white/20 text-white font-semibold px-8 py-3.5 rounded-full transition">
+              Explore services
+            </a>
+          </div>
+          <div class="mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-sm text-slate-300">
+            <div class="flex items-center gap-2"><span class="text-sky-400 text-lg">✔</span> 50,000+ tests done</div>
+            <div class="flex items-center gap-2"><span class="text-sky-400 text-lg">✔</span> 99.8% accuracy</div>
+            <div class="flex items-center gap-2"><span class="text-sky-400 text-lg">✔</span> Same-day reports</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Services Preview -->
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">What we offer</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-2">Comprehensive diagnostics</h2>
+          <p class="text-slate-600 mt-4 text-lg">Hospital-grade diagnostics with quick turnaround times.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl transition">
+            <div class="text-3xl mb-3">🩸</div>
+            <h3 class="font-bold text-slate-800">Pathology</h3>
+            <p class="text-slate-500 text-sm mt-2">Blood, urine &amp; tissue analysis.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl transition">
+            <div class="text-3xl mb-3">📸</div>
+            <h3 class="font-bold text-slate-800">Radiology</h3>
+            <p class="text-slate-500 text-sm mt-2">X‑ray, CT, MRI &amp; ultrasound.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl transition">
+            <div class="text-3xl mb-3">❤️</div>
+            <h3 class="font-bold text-slate-800">Cardiology</h3>
+            <p class="text-slate-500 text-sm mt-2">ECG, echo &amp; stress tests.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-slate-100 shadow-sm hover:shadow-xl transition">
+            <div class="text-3xl mb-3">🧬</div>
+            <h3 class="font-bold text-slate-800">Genomics</h3>
+            <p class="text-slate-500 text-sm mt-2">Genetic &amp; preventive screening.</p>
+          </div>
+        </div>
+        <div class="text-center mt-10">
+          <a href="#" data-page="services" class="nav-link text-sky-700 font-semibold hover:underline">View all services →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA banner -->
+    <section class="py-16 bg-sky-700">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 text-center">
+        <h2 class="text-3xl sm:text-4xl font-bold text-white">Ready to prioritize your health?</h2>
+        <p class="text-sky-100 mt-4 text-lg max-w-2xl mx-auto">Book a test or consult with our specialists today. Walk‑ins welcome, appointments preferred.</p>
+        <div class="mt-8 flex flex-wrap justify-center gap-4">
+          <a href="#" data-page="contact" class="nav-link bg-white text-sky-700 font-semibold px-8 py-3.5 rounded-full shadow-lg hover:bg-sky-50 transition">Book appointment</a>
+          <a href="tel:+18005550199" class="bg-transparent border-2 border-white/60 text-white font-semibold px-8 py-3.5 rounded-full hover:bg-white/10 transition">Call: 1800‑DIAGNO</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- PAGE: SERVICES -->
+  <!-- ================================================================ -->
+  <div id="page-services" class="page">
+    <section class="py-16 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+        <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">Our Services</span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 mt-2">Diagnostics built around you</h1>
+        <p class="text-slate-600 mt-4 text-lg max-w-3xl mx-auto">From routine blood work to advanced imaging, we offer a full spectrum of diagnostic services with rapid turnaround times and expert interpretation.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">🩸</div>
+            <h3 class="text-2xl font-bold text-slate-800">Pathology</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">Comprehensive blood and tissue analysis including CBC, lipid profile, liver &amp; kidney function, thyroid, diabetes screening, and more.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Same‑day reports</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Home collection available</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> NABL certified</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $25</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">📸</div>
+            <h3 class="text-2xl font-bold text-slate-800">Radiology &amp; Imaging</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">Digital X‑ray, ultrasound, CT scan, and MRI. Our radiologists provide accurate reads with detailed reports.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Low‑dose CT</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> 3T MRI</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Expert radiologists</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $60</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">❤️</div>
+            <h3 class="text-2xl font-bold text-slate-800">Cardiology</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">ECG, echocardiography, stress tests, and Holter monitoring for complete cardiac assessment.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Quick results</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Cardiologist reviewed</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Preventive packages</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $45</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">🧬</div>
+            <h3 class="text-2xl font-bold text-slate-800">Genomic Testing</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">Genetic screening, carrier testing, and personalized health insights using next‑generation sequencing.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Hereditary risk panels</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Pharmacogenomics</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Genetic counselling</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $199</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">🧪</div>
+            <h3 class="text-2xl font-bold text-slate-800">Specialized Tests</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">Hormone assays, tumor markers, allergy panels, autoimmune screens, and infectious disease testing.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> High sensitivity</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Rapid turnaround</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Pathologist verified</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $35</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+
+          <!-- Service 6 -->
+          <div class="bg-white rounded-2xl p-8 shadow-sm border border-slate-100 hover:shadow-xl transition-shadow">
+            <div class="text-4xl mb-4">🚑</div>
+            <h3 class="text-2xl font-bold text-slate-800">Home Collection</h3>
+            <p class="text-slate-500 mt-3 text-sm leading-relaxed">Safe and hygienic sample collection at your home or office. Book online or by phone.</p>
+            <ul class="mt-5 space-y-2 text-sm text-slate-600">
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Trained phlebotomists</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Morning slots available</li>
+              <li class="flex items-center gap-2"><span class="text-sky-600">✓</span> Digital reports</li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-slate-100 flex justify-between items-center">
+              <span class="text-sky-700 font-bold text-lg">From $19</span>
+              <a href="#" data-page="contact" class="nav-link text-sky-700 font-semibold text-sm hover:underline">Book now →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CTA strip -->
+        <div class="mt-16 bg-sky-700 rounded-3xl p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+          <div>
+            <h3 class="text-2xl font-bold text-white">Not sure which test you need?</h3>
+            <p class="text-sky-100 mt-2">Our health advisors can help you choose the right package.</p>
+          </div>
+          <a href="#" data-page="contact" class="nav-link bg-white text-sky-700 font-semibold px-8 py-3.5 rounded-full shadow-lg hover:bg-sky-50 transition whitespace-nowrap">Talk to an advisor</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- PAGE: DOCTORS -->
+  <!-- ================================================================ -->
+  <div id="page-doctors" class="page">
+    <section class="py-16 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+        <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">Our Team</span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 mt-2">Meet our specialists</h1>
+        <p class="text-slate-600 mt-4 text-lg max-w-3xl mx-auto">A dedicated team of senior pathologists, radiologists, and cardiologists committed to accurate diagnosis and compassionate care.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Doctor cards 1-4 -->
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👩‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Anika Sharma</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Senior Pathologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">MD (Pathology), 15+ years experience in clinical and molecular diagnostics.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">CBC</span>
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">Molecular</span>
+              </div>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Fri</span><span>·</span><span>9am‑5pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👨‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Rajiv Menon</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Consultant Radiologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">MD (Radiology), special interest in cross‑sectional imaging and MRI.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">MRI</span>
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">CT</span>
+              </div>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Sat</span><span>·</span><span>10am‑6pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👩‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Leila Hassan</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Cardiologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">DM (Cardiology), expert in non‑invasive cardiac imaging and preventive cardiology.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">ECG</span>
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">Echo</span>
+              </div>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Tue‑Sat</span><span>·</span><span>9am‑3pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👨‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Samuel Okoro</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Clinical Geneticist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">PhD, FACMG, focused on hereditary cancer syndromes and genomic medicine.</p>
+              <div class="mt-4 flex flex-wrap gap-2">
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">NGS</span>
+                <span class="bg-sky-50 text-sky-700 text-xs font-semibold px-2.5 py-1 rounded-full">Counselling</span>
+              </div>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Thu</span><span>·</span><span>11am‑7pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra specialists row -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-8">
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👩‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Mei Chen</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Endocrinologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">Specialist in hormone disorders, diabetes management, and thyroid diagnostics.</p>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Fri</span><span>·</span><span>8am‑4pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👨‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Peter Novak</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Microbiologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">Expert in infectious disease testing, culture sensitivity, and antimicrobial stewardship.</p>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Sat</span><span>·</span><span>7am‑3pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👩‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. Sofia Rossi</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Haematologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">Special interest in blood disorders, coagulation, and anaemia diagnostics.</p>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Tue‑Sat</span><span>·</span><span>9am‑5pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden hover:shadow-xl transition-shadow">
+            <div class="h-56 bg-gradient-to-br from-sky-100 to-sky-200 flex items-center justify-center text-7xl">👨‍⚕️</div>
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-slate-800">Dr. David Kim</h3>
+              <p class="text-sky-700 text-sm font-semibold mt-1">Neurologist</p>
+              <p class="text-slate-500 text-sm mt-3 leading-relaxed">Expert in EEG, nerve conduction studies, and neurodegenerative diagnostics.</p>
+              <div class="mt-4 flex items-center gap-2 text-xs text-slate-400">
+                <span>📅 Mon‑Fri</span><span>·</span><span>10am‑6pm</span>
+              </div>
+              <a href="#" data-page="contact" class="nav-link mt-5 block text-center bg-sky-600 hover:bg-sky-700 text-white text-sm font-semibold py-2.5 rounded-full transition">Book consultation</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- PAGE: ABOUT -->
+  <!-- ================================================================ -->
+  <div id="page-about" class="page">
+    <section class="py-16 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+        <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">About Us</span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 mt-2">Our story &amp; mission</h1>
+        <p class="text-slate-600 mt-4 text-lg max-w-3xl mx-auto">SHANDHANI Diagnostic Complex was founded with a simple goal: make accurate, affordable diagnostics accessible to everyone.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-16 items-center">
+        <div>
+          <h2 class="text-3xl font-bold text-slate-900">Committed to precision &amp; care</h2>
+          <p class="text-slate-600 mt-6 text-lg leading-relaxed">Since 2010, we have grown from a small pathology lab to a full‑service diagnostic hospital. Our state‑of‑the‑art facility houses advanced imaging equipment, a molecular diagnostics unit, and a team of internationally trained specialists.</p>
+          <p class="text-slate-600 mt-4 text-lg leading-relaxed">We believe that behind every sample is a person. That's why we prioritize clear communication, quick turnaround, and compassionate support at every step.</p>
+          <div class="mt-8 grid grid-cols-2 gap-4">
+            <div class="bg-white p-5 rounded-xl border border-slate-100"><p class="text-2xl font-bold text-sky-700">2010</p><p class="text-sm text-slate-500">Founded</p></div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100"><p class="text-2xl font-bold text-sky-700">3</p><p class="text-sm text-slate-500">Locations</p></div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100"><p class="text-2xl font-bold text-sky-700">150+</p><p class="text-sm text-slate-500">Team members</p></div>
+            <div class="bg-white p-5 rounded-xl border border-slate-100"><p class="text-2xl font-bold text-sky-700">98%</p><p class="text-sm text-slate-500">Patient satisfaction</p></div>
+          </div>
+        </div>
+        <div class="bg-gradient-to-br from-sky-100 to-white p-8 rounded-3xl border border-sky-100 shadow-lg flex items-center justify-center">
+          <div class="text-9xl">🏥</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <h2 class="text-3xl font-bold text-slate-900 text-center">Our core values</h2>
+        <div class="grid sm:grid-cols-3 gap-8 mt-12">
+          <div class="text-center p-6">
+            <div class="w-16 h-16 bg-sky-100 text-sky-700 rounded-2xl flex items-center justify-center mx-auto text-3xl">🎯</div>
+            <h3 class="text-xl font-bold text-slate-800 mt-4">Accuracy</h3>
+            <p class="text-slate-500 text-sm mt-2 leading-relaxed">Every result is verified through rigorous quality control and double‑check protocols.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="w-16 h-16 bg-sky-100 text-sky-700 rounded-2xl flex items-center justify-center mx-auto text-3xl">🤝</div>
+            <h3 class="text-xl font-bold text-slate-800 mt-4">Compassion</h3>
+            <p class="text-slate-500 text-sm mt-2 leading-relaxed">We treat every patient with dignity, empathy, and clear communication.</p>
+          </div>
+          <div class="text-center p-6">
+            <div class="w-16 h-16 bg-sky-100 text-sky-700 rounded-2xl flex items-center justify-center mx-auto text-3xl">⚡</div>
+            <h3 class="text-xl font-bold text-slate-800 mt-4">Speed</h3>
+            <p class="text-slate-500 text-sm mt-2 leading-relaxed">Same‑day reports for most routine tests, because timely diagnosis saves lives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-slate-50 border-t border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8">
+        <h2 class="text-2xl font-bold text-slate-900 text-center mb-10">Accreditations &amp; Partners</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center"><p class="text-3xl">🏅</p><p class="font-semibold text-slate-700 mt-2 text-sm">NABL Accredited</p></div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center"><p class="text-3xl">🌐</p><p class="font-semibold text-slate-700 mt-2 text-sm">ISO 15189</p></div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center"><p class="text-3xl">🔬</p><p class="font-semibold text-slate-700 mt-2 text-sm">CAP Certified</p></div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 text-center"><p class="text-3xl">💊</p><p class="font-semibold text-slate-700 mt-2 text-sm">NABH Partner</p></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================================================================ -->
+  <!-- PAGE: CONTACT  (with working booking system) -->
+  <!-- ================================================================ -->
+  <div id="page-contact" class="page">
+    <section class="py-16 bg-white border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 text-center">
+        <span class="text-sky-700 font-semibold text-sm tracking-wider uppercase">Get in touch</span>
+        <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 mt-2">Book an appointment</h1>
+        <p class="text-slate-600 mt-4 text-lg max-w-3xl mx-auto">Fill out the form and our team will get back to you within 30 minutes. For urgent testing, call us directly.</p>
+      </div>
+    </section>
+
+    <section class="py-20 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-5 gap-12">
+        <!-- Contact info -->
+        <div class="lg:col-span-2 space-y-6">
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
+            <span class="text-2xl">📍</span>
+            <div>
+              <h3 class="font-bold text-slate-800">Address</h3>
+              <p class="text-slate-500 text-sm mt-1">42 Health Avenue, MedCity, MC 10001</p>
+            </div>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
+            <span class="text-2xl">📞</span>
+            <div>
+              <h3 class="font-bold text-slate-800">Phone</h3>
+              <p class="text-slate-500 text-sm mt-1">+1 (800) 555‑0199</p>
+              <p class="text-slate-500 text-sm">+1 (800) 555‑0200 (Home collection)</p>
+            </div>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
+            <span class="text-2xl">✉️</span>
+            <div>
+              <h3 class="font-bold text-slate-800">Email</h3>
+              <p class="text-slate-500 text-sm mt-1">care@shandhani.com</p>
+              <p class="text-slate-500 text-sm">reports@shandhani.com</p>
+            </div>
+          </div>
+          <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm flex items-start gap-4">
+            <span class="text-2xl">⏰</span>
+            <div>
+              <h3 class="font-bold text-slate-800">Hours</h3>
+              <p class="text-slate-500 text-sm mt-1">Mon‑Sat: 7:00 AM – 9:00 PM</p>
+              <p class="text-slate-500 text-sm">Sunday: 8:00 AM – 2:00 PM (limited services)</p>
+            </div>
+          </div>
+
+          <div class="bg-sky-100 rounded-2xl h-48 flex items-center justify-center border border-sky-200">
+            <div class="text-center">
+              <p class="text-4xl">🗺️</p>
+              <p class="text-sm text-sky-800 font-medium mt-2">MedCity Diagnostic District</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form with working booking system -->
+        <div class="lg:col-span-3 bg-white p-8 rounded-3xl border border-slate-100 shadow-lg">
+          <h2 class="text-2xl font-bold text-slate-800 mb-6">Request an appointment</h2>
+
+          <!-- Success message (hidden by default) -->
+          <div id="booking-success" class="hidden mb-6 bg-green-50 border border-green-200 text-green-800 rounded-xl p-4 flex items-start gap-3">
+            <span class="text-2xl">✅</span>
+            <div>
+              <p class="font-semibold">Booking request sent!</p>
+              <p class="text-sm mt-1">We will contact you shortly to confirm your appointment.</p>
+            </div>
+          </div>
+
+          <!-- Error message (hidden by default) -->
+          <div id="booking-error" class="hidden mb-6 bg-red-50 border border-red-200 text-red-800 rounded-xl p-4 flex items-start gap-3">
+            <span class="text-2xl">⚠️</span>
+            <div>
+              <p class="font-semibold">Something went wrong.</p>
+              <p class="text-sm mt-1">Please call us at +1 (800) 555‑0199 or try again.</p>
+            </div>
+          </div>
+
+          <form id="booking-form" action="https://formspree.io/f/xwlpyqnk" method="POST" class="space-y-5">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-slate-700 mb-1">Full name *</label>
+                <input name="full_name" type="text" placeholder="John Doe" required
+                  class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition">
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-slate-700 mb-1">Phone number *</label>
+                <input name="phone" type="tel" placeholder="+1 234 567 890" required
+                  class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition">
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Email address *</label>
+              <input name="email" type="email" placeholder="john@example.com" required
+                class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition">
+            </div>
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-sm font-medium text-slate-700 mb-1">Service required *</label>
+                <select name="service" required
+                  class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition bg-white">
+                  <option value="">-- Select a service --</option>
+                  <option>Pathology (blood test)</option>
+                  <option>Radiology (X‑ray, ultrasound)</option>
+                  <option>Cardiology (ECG, echo)</option>
+                  <option>Genomic testing</option>
+                  <option>Home sample collection</option>
+                  <option>Other / not sure</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-slate-700 mb-1">Preferred date *</label>
+                <input name="preferred_date" type="date" required id="preferred-date"
+                  class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition">
+              </div>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-slate-700 mb-1">Additional notes</label>
+              <textarea name="notes" rows="3" placeholder="Any specific requirements or symptoms..."
+                class="w-full border border-slate-300 rounded-xl px-4 py-3 text-sm focus:ring-2 focus:ring-sky-500 focus:border-sky-500 outline-none transition"></textarea>
+            </div>
+            <button type="submit" id="submit-btn"
+              class="w-full bg-sky-600 hover:bg-sky-700 text-white font-semibold py-3.5 rounded-xl shadow-md shadow-sky-200 transition text-base disabled:opacity-60 disabled:cursor-not-allowed">
+              Submit request
+            </button>
+            <p class="text-xs text-slate-400 text-center">By submitting, you agree to our privacy policy and terms of service.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+<footer class="bg-slate-900 text-slate-300 pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+    <div>
+      <div class="flex items-center gap-2 text-2xl font-bold text-white">
+        <span>🔬</span> DiagnoCare
+      </div>
+      <p class="mt-4 text-sm text-slate-400">Accurate diagnostics, compassionate care.</p>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Quick Links</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.html" class="hover:text-white">Home</a></li>
+        <li><a href="services.html" class="hover:text-white">Services</a></li>
+        <li><a href="doctors.html" class="hover:text-white">Doctors</a></li>
+        <li><a href="about.html" class="hover:text-white">About</a></li>
+        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Services</h4>
+      <ul class="space-y-2 text-sm">
+        <li><a href="services.html" class="hover:text-white">Pathology</a></li>
+        <li><a href="services.html" class="hover:text-white">Radiology</a></li>
+        <li><a href="services.html" class="hover:text-white">Cardiology</a></li>
+        <li><a href="services.html" class="hover:text-white">Genomic Tests</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="text-white font-semibold text-lg mb-4">Contact</h4>
+      <ul class="space-y-3 text-sm">
+        <li>📍 42 Health Ave, MedCity</li>
+        <li>📞 +1 (800) 555-0199</li>
+        <li>✉️ <a href="mailto:care@diagnocare.com" class="hover:text-white">care@diagnocare.com</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 mt-12 pt-8 border-t border-slate-800 text-sm text-slate-500 flex flex-col sm:flex-row items-center justify-between gap-2">
+    <p>© 2026 DiagnoCare Diagnostic Hospital. All rights reserved.</p>
+    <p>
+      Developed By
+      <a href="https://nh-404.github.io" class="text-sky-500 hover:underline" target="_blank" rel="noopener">Tasnimul Hasan</a>
+    </p>
+  </div>
+</footer>
+
+  <!-- ========== SCRIPT: mobile menu + routing + booking ========== -->
+  <script>
+    // ===== MOBILE MENU =====
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+
+    // ===== PAGE ROUTING =====
+    const pages = document.querySelectorAll('.page');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    function showPage(pageId) {
+      pages.forEach(p => p.classList.remove('active'));
+      const target = document.getElementById('page-' + pageId);
+      if (target) target.classList.add('active');
+      mobileMenu.classList.add('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const page = link.getAttribute('data-page');
+        if (page) showPage(page);
+      });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      showPage('home');
+
+      // ===== SET MIN DATE TO TODAY (prevent past bookings) =====
+      const dateInput = document.getElementById('preferred-date');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.min = today;
+      }
+    });
+
+    // ===== BOOKING FORM SUBMISSION =====
+    const bookingForm = document.getElementById('booking-form');
+    const successBox = document.getElementById('booking-success');
+    const errorBox = document.getElementById('booking-error');
+    const submitBtn = document.getElementById('submit-btn');
+
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        // Hide previous messages
+        successBox.classList.add('hidden');
+        errorBox.classList.add('hidden');
+
+        // Loading state
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          const formData = new FormData(bookingForm);
+
+          const response = await fetch(bookingForm.action, {
+            method: 'POST',
+            body: formData,
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (response.ok) {
+            // Success
+            successBox.classList.remove('hidden');
+            bookingForm.reset();
+            // Scroll to success message
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // Auto-hide after 8 seconds
+            setTimeout(() => successBox.classList.add('hidden'), 8000);
+          } else {
+            // Server error
+            errorBox.classList.remove('hidden');
+          }
+        } catch (err) {
+          // Network error
+          errorBox.classList.remove('hidden');
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+        }
+      });
+    }
+  </script>
+</body>
+</html>
